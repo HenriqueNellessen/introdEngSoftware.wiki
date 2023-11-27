@@ -1,1 +1,1 @@
-![image](https://github.com/HenriqueNellessen/introdEngSoftware/assets/142835627/15a1f870-3dc4-47ef-a08c-0a3ca79b74f2)
+![image](https://github.com/HenriqueNellessen/introdEngSoftware/assets/142835627/05364390-4f3e-45d9-b318-35ca6cf0d00e)
