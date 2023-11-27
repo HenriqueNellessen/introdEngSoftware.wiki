@@ -6,7 +6,7 @@ Objetivo: Retratar as ações do atendimento do pedido, desde a escolha dos iten
 
 Pré-condições:
 - O Sistema está instalado e configurado em cada franquia da Pizzaria.
-
+- O cliente está com o aplicativo instalado em seu celular.
 Fluxo Principal:
 1. O cliente abre o aplicativo.
 2. O sistema apresenta na tela a opção de fazer um pedido para o cliente.
